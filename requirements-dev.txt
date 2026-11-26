@@ -1,0 +1,8 @@
+# Test and image tools only; the site itself needs nothing installed.
+# python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
+# .venv/bin/python -m playwright install chromium webkit
+playwright==1.60.0
+pytest==8.4.2
+pytest-playwright==0.7.1
+axe-playwright-python==0.1.8
+pillow==11.3.0

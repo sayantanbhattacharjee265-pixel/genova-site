@@ -1,0 +1,127 @@
+---
+title: Our products — Genova jute, cotton and canvas bags
+description: Browse Genova's catalogue of jute, cotton and canvas bags by category: shopping and gift bags, beach totes, bottle bags, pouches, backpacks and custom-printed bags.
+nav: products
+css: pages/products
+---
+    <section class="section section--hero">
+      <div class="wrap split cat-hero">
+        <div class="cat-hero__copy">
+          <div>
+            <p class="eyebrow hero-head__tag">Product catalogue / 2026</p>
+            <h1 class="hero-head__title cat-hero__title">Jute, cotton and canvas bags for every use.</h1>
+            <p class="lede hero-head__lede">Browse {{catalog_total}} designs by category. Every bag can be made in your size, colour and print. Note the product code and ask us for a quote.</p>
+            <div class="hero-head__actions">
+              <a class="btn btn--clay" href="#catalogue">Browse the catalogue</a>
+              <a class="btn btn--outline" href="#customise">Custom printing</a>
+            </div>
+          </div>
+          <p class="label hero-head__tags"><span class="hero-head__rule" aria-hidden="true"></span>B2B &amp; B2C&nbsp;&middot; Custom print&nbsp;&middot; Bulk &amp; single orders</p>
+        </div>
+        <figure class="cat-hero__media">
+          <img class="photo" src="assets/images/products/hero-bags.jpg" alt="A lemon-print jute tote and a tropical-print beach bag with rope handles." width="1600" height="1067" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">01 / Catalogue</p>
+          <h2 class="section-head__title" id="catalogue-title">Choose a category.</h2>
+          <p class="section-head__lede">Quote the code under a bag (for example GN-JS-01) when you contact us, and we will know exactly which one you mean.</p>
+        </header>
+        <nav class="catalogue__filter" aria-label="Product categories">
+          <ul class="chips">
+              {{catalog_chips}}
+          </ul>
+        </nav>
+        <p class="label catalogue__count" aria-live="polite" data-catalogue-count>Showing all {{catalog_total}} products</p>
+        <ul class="catalogue__grid" data-catalogue>
+          {{catalog_grid}}
+        </ul>
+        <div class="catalogue__more" data-catalogue-more hidden>
+          <button class="btn btn--outline" type="button" data-more>Show more</button>
+          <button class="btn btn--clay" type="button" data-all>View all</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white" id="customise" aria-labelledby="customise-title">
+      <div class="wrap techpack">
+        <figure class="sheet">
+          <div class="sheet__head label"><span>Genova &middot; Custom order</span><span>Spec sheet</span></div>
+          <div class="sheet__frame">
+            <img class="sheet__img" src="assets/images/products/custom-print.jpg" alt="A natural jute shopping bag printed in green with a farm shop's name and logo, marked with the four parts you can specify." width="1184" height="864" loading="lazy" decoding="async">
+            <span class="pin pin--1" aria-hidden="true">1</span><span class="pin pin--2" aria-hidden="true">2</span><span class="pin pin--3" aria-hidden="true">3</span><span class="pin pin--4" aria-hidden="true">4</span>
+          </div>
+          <figcaption class="sheet__caption">A jute shopper we printed for a client: their artwork, our bag.</figcaption>
+        </figure>
+        <div class="techpack__copy">
+          <header class="section-head section-head--flush">
+            <p class="eyebrow">02 / Make it yours</p>
+            <h2 class="section-head__title" id="customise-title">Your bag, your print, your choice of finish.</h2>
+            <p class="section-head__lede">Start from any bag in the catalogue, then specify the four parts marked on the sheet.</p>
+          </header>
+          <ol class="spec">
+            <li class="spec__row">
+              <span class="pin pin--static" aria-hidden="true">1</span>
+              <div>
+                <h3 class="spec__title">Print</h3>
+                <p class="spec__text">Your logo, slogan or full-colour artwork, on one side or all over.</p>
+                <ul class="spec__options"><li class="label">One side</li><li class="label">Both sides</li><li class="label">All-over</li></ul>
+              </div>
+            </li>
+            <li class="spec__row">
+              <span class="pin pin--static" aria-hidden="true">2</span>
+              <div>
+                <h3 class="spec__title">Handles</h3>
+                <p class="spec__text">The grip and look of the bag, chosen to suit its load.</p>
+                <ul class="spec__options"><li class="label">Cotton rope</li><li class="label">Padded jute</li><li class="label">Webbing</li><li class="label">Cane ring</li></ul>
+              </div>
+            </li>
+            <li class="spec__row">
+              <span class="pin pin--static" aria-hidden="true">3</span>
+              <div>
+                <h3 class="spec__title">Fabric</h3>
+                <p class="spec__text">The body of the bag, natural or dyed to your colour.</p>
+                <ul class="spec__options"><li class="label">Jute</li><li class="label">Cotton</li><li class="label">Canvas</li></ul>
+              </div>
+            </li>
+            <li class="spec__row">
+              <span class="pin pin--static" aria-hidden="true">4</span>
+              <div>
+                <h3 class="spec__title">Details</h3>
+                <p class="spec__text">Finishing touches that make the bag work harder.</p>
+                <ul class="spec__options"><li class="label">Windows</li><li class="label">Zips</li><li class="label">Pockets</li><li class="label">Linings</li><li class="label">Gussets</li></ul>
+              </div>
+            </li>
+          </ol>
+          <div class="hero-head__actions">
+            <a class="btn btn--clay" href="index.html#enquiry" data-enquiry="Custom-printed bags">Ask about custom printing</a>
+            <a class="btn btn--outline" href="#c-custom-branded">See bags we have printed</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cow-dung" aria-labelledby="cow-dung-title">
+      <div class="wrap split extra">
+        <img class="photo extra__img" src="assets/images/products/cow-dung.jpg" alt="A stack of sun-dried cow dung cakes on jute cloth, beside a woven basket of cakes and marigold flowers." width="1600" height="1067" loading="lazy" decoding="async">
+        <div>
+          <p class="eyebrow">03 / Also from Genova</p>
+          <h2 class="section-head__title" id="cow-dung-title">Cow dung, packed in our own jute.</h2>
+          <p class="section-head__lede">Sun-dried, composted cow dung from West Bengal, supplied as powder, granules or dried cakes in jute sacks. For gardens, nurseries, farms and ceremonies.</p>
+          <ul class="extra__forms">
+            <li class="label">Powder</li>
+            <li class="label">Granules</li>
+            <li class="label">Dried cakes</li>
+          </ul>
+          <div class="hero-head__actions">
+            <a class="btn btn--outline" href="index.html#enquiry" data-enquiry="Cow Dung">Enquire about cow dung</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{{> cta tone="forest" eyebrow="Found a bag you like?" title="Send us the code and the quantity." text="We will come back with sizes, print options and a quote." button="Start an enquiry" topic=""}}

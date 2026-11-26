@@ -1,0 +1,88 @@
+# Netlify: publish the static site; no build step.
+# Mirrors: deploy/apache.htaccess and deploy/nginx.conf.example — keep all three in step.
+[build]
+  publish = "public"
+
+# The Cow Dung page was folded into the Products page (Nov 2026): send old links there.
+# Listed before the 404 rule, because Netlify uses the first rule that matches.
+[[redirects]]
+  from = "/products/cow-dung.html"
+  to = "/products.html#cow-dung"
+  status = 301
+[[redirects]]
+  from = "/products/cow-dung"
+  to = "/products.html#cow-dung"
+  status = 301
+
+# Not-found pages. Real files always win (no `force`), so this only catches unknown URLs.
+# 404.html uses root paths (/assets/…), so the site must be served from the domain root.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# Security headers on every response.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Cross-Origin-Opener-Policy = "same-origin"
+    # Every script, style, font and image is self-hosted; data: covers two small SVG icons in CSS.
+    # 'unsafe-inline' is only for the badge the Netlify free plan injects (an inline srcdoc iframe);
+    # the site itself has no inline code, and deploy/ (no badge) sends the policy without it.
+    # Moving forms to Formspree/Web3Forms? Add that origin to connect-src (and in deploy/).
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+
+# HTML, sitemap and robots: always revalidate, so a deploy shows up immediately.
+# Every page in public/ must be covered here (tests/test_structure.py checks it).
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/about.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/products.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/404.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+# CSS and JS carry a ?v= content hash (build.py) and fonts never change: cache for a year.
+[[headers]]
+  for = "/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Images have no ?v= hash, so a replaced photo must reach visitors: cache for a week.
+[[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

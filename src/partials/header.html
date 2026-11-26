@@ -1,0 +1,21 @@
+  <header class="site-header">
+    <div class="wrap site-nav">
+      <a class="site-nav__brand" href="{{root}}index.html" aria-label="Genova home">
+        <img src="{{root}}assets/images/brand/genova-emblem.png" alt="" width="56" height="56">
+        <span class="site-nav__wordmark" aria-hidden="true"><span class="site-nav__name">Genova</span><span class="site-nav__legal">Pvt. Ltd.</span></span>
+      </a>
+      <nav class="site-nav__menu" id="site-menu" aria-label="Primary">
+        <ul>
+          <li><a class="site-nav__link" href="{{root}}index.html"{{current_home}} data-label="Home">Home</a></li>
+          <li><a class="site-nav__link" href="{{root}}about.html"{{current_about}} data-label="About us">About us</a></li>
+          <li><a class="site-nav__link" href="{{root}}products.html"{{current_products}} data-label="Our products">Our products</a></li>
+          <li><a class="site-nav__link" href="{{root}}index.html#enquiry" data-enquiry data-label="Contact us">Contact us</a></li>
+        </ul>
+        <a class="btn btn--forest btn--sm btn--tracked" href="{{root}}index.html#enquiry" data-enquiry>Get a quote</a>
+      </nav>
+      <div class="site-nav__actions">
+        <a class="btn btn--forest btn--sm btn--tracked" href="{{root}}index.html#enquiry" data-enquiry>Get a quote</a>
+        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>

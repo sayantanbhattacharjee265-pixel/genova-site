@@ -1,0 +1,822 @@
+{
+ "categories": [
+  {
+   "id": "jute-shopping",
+   "name": "Jute shopping & gift bags",
+   "short": "Jute & gift",
+   "text": "Everyday shoppers, gift bags and printed totes in natural and dyed jute."
+  },
+  {
+   "id": "beach-fashion",
+   "name": "Beach & fashion totes",
+   "short": "Beach & fashion",
+   "text": "Roomy printed totes with rope, cane or fabric handles; many lined and zipped."
+  },
+  {
+   "id": "cotton-canvas",
+   "name": "Cotton & canvas totes",
+   "short": "Cotton & canvas",
+   "text": "Soft, washable totes in cotton and heavier canvas, plain or printed."
+  },
+  {
+   "id": "bottle-wine",
+   "name": "Bottle & wine bags",
+   "short": "Bottle & wine",
+   "text": "One-, two-, three- and six-bottle carriers, many with a clear window."
+  },
+  {
+   "id": "pouches-drawstring",
+   "name": "Pouches & drawstring bags",
+   "short": "Pouches & drawstring",
+   "text": "Zip pouches, cosmetic and toiletry bags, and drawstring backpacks."
+  },
+  {
+   "id": "backpacks-travel",
+   "name": "Backpacks, travel & office",
+   "short": "Backpacks & travel",
+   "text": "Backpacks, duffels, document bags and laptop sleeves."
+  },
+  {
+   "id": "custom-branded",
+   "name": "Custom-branded bags",
+   "short": "Custom-branded",
+   "text": "Bags we have printed with our clients' names, logos and artwork."
+  }
+ ],
+ "products": [
+  {
+   "code": "GN-JS-01",
+   "name": "Floral print jute bag, cane handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-01.jpg",
+   "featured": 1
+  },
+  {
+   "code": "GN-JS-02",
+   "name": "Tapered jute tote, printed border",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-03",
+   "name": "Tapered jute tote, contrast gusset",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "H 35 · Gusset 15.5 · Handle 53 cm",
+   "image": "catalog/gn-js-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-04",
+   "name": "Black jute tote with canvas pocket",
+   "category": "jute-shopping",
+   "material": "Jute & cotton",
+   "size": "",
+   "image": "catalog/gn-js-04.jpg",
+   "featured": 3
+  },
+  {
+   "code": "GN-JS-05",
+   "name": "Two-tone jute tote, leather-look handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-06",
+   "name": "Natural jute bag, cane ring handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-06.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-07",
+   "name": "Floral shopping bag, rope handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "H 35 · W 43 · Gusset 17 · Handle 52 cm",
+   "image": "catalog/gn-js-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-08",
+   "name": "Geometric print jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-08.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-09",
+   "name": "Black jute lunch bag",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-09.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-10",
+   "name": "Blue pattern jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-10.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-11",
+   "name": "Painted houses jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-11.jpg",
+   "featured": 9
+  },
+  {
+   "code": "GN-JS-12",
+   "name": "Plain natural jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-12.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-13",
+   "name": "Juco bag with magenta border",
+   "category": "jute-shopping",
+   "material": "Jute & cotton",
+   "size": "",
+   "image": "catalog/gn-js-13.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-14",
+   "name": "Natural jute tote, cane ring handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-14.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-15",
+   "name": "Laminated jute bag, orange gusset",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-15.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-16",
+   "name": "Black jute gift bag with window",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-16.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-17",
+   "name": "Jute bag with white canvas panel",
+   "category": "jute-shopping",
+   "material": "Jute & canvas",
+   "size": "",
+   "image": "catalog/gn-js-17.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-18",
+   "name": "Polka dot jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-18.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-19",
+   "name": "Lemon print jute tote",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-19.jpg",
+   "featured": 5
+  },
+  {
+   "code": "GN-JS-20",
+   "name": "Tropical print jute shopper",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-20.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-21",
+   "name": "Jute tote, rainbow webbing handles",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-21.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-22",
+   "name": "Paris print jute bag",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-22.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-23",
+   "name": "Pink jute bag, floral pocket",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-23.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-24",
+   "name": "Santorini print jute bag",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-js-24.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-25",
+   "name": "Jute bag with teal canvas pocket",
+   "category": "jute-shopping",
+   "material": "Jute & canvas",
+   "size": "",
+   "image": "catalog/gn-js-25.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-JS-26",
+   "name": "Toucan print jute bag, zip pocket",
+   "category": "jute-shopping",
+   "material": "Jute",
+   "size": "H 34 · W 44 · Base 12 · Handle 54 cm",
+   "image": "catalog/gn-js-26.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-01",
+   "name": "Greek key beach bag, lined with zip",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "H 36 · W 42 · Base 14 · Handle 68 cm",
+   "image": "catalog/gn-bf-01.jpg",
+   "featured": 2
+  },
+  {
+   "code": "GN-BF-02",
+   "name": "Tropical bird beach bag",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-03",
+   "name": "Striped beach tote, rope handles",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-04",
+   "name": "Striped jute beach tote with pocket",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-05",
+   "name": "Swirl print weekend bag",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-06",
+   "name": "Floral panel beach bag",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-06.jpg",
+   "featured": 10
+  },
+  {
+   "code": "GN-BF-07",
+   "name": "Maroon fashion tote, cane handles",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-07.jpg",
+   "featured": 7
+  },
+  {
+   "code": "GN-BF-08",
+   "name": "Strawberry print beach tote",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-08.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-09",
+   "name": "Tropical print beach bag",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-09.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-10",
+   "name": "Teal fashion tote, printed handles",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-10.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-11",
+   "name": "Lattice print tote, rope handles",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bf-11.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BF-12",
+   "name": "Butterfly ladies bag with zip",
+   "category": "beach-fashion",
+   "material": "Jute",
+   "size": "H 34 · W 34 · Gusset 18 · Handle 70 cm",
+   "image": "catalog/gn-bf-12.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-01",
+   "name": "Canvas boat tote, orange base",
+   "category": "cotton-canvas",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cc-01.jpg",
+   "featured": 4
+  },
+  {
+   "code": "GN-CC-02",
+   "name": "Canvas tote with dark trim",
+   "category": "cotton-canvas",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cc-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-03",
+   "name": "Striped cotton tote",
+   "category": "cotton-canvas",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-cc-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-04",
+   "name": "Cotton tote, botanical print",
+   "category": "cotton-canvas",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-cc-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-05",
+   "name": "Grey cotton tote, star print",
+   "category": "cotton-canvas",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-cc-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-06",
+   "name": "Block print canvas tote",
+   "category": "cotton-canvas",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cc-06.jpg",
+   "featured": 11
+  },
+  {
+   "code": "GN-CC-07",
+   "name": "Canvas tote, blue handles",
+   "category": "cotton-canvas",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cc-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-08",
+   "name": "Black cotton tote with button",
+   "category": "cotton-canvas",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-cc-08.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CC-09",
+   "name": "Geometric print cotton tote",
+   "category": "cotton-canvas",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-cc-09.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-01",
+   "name": "Three-bottle jute carrier with window",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-01.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-02",
+   "name": "Two-bottle jute bag with window",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-02.jpg",
+   "featured": 6
+  },
+  {
+   "code": "GN-BW-03",
+   "name": "Jute bottle bag, drawstring",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-04",
+   "name": "Single-bottle bag with window",
+   "category": "bottle-wine",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-bw-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-05",
+   "name": "Six-bottle jute carrier",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-06",
+   "name": "Single-bottle jute bag, cane handles",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-06.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-07",
+   "name": "Single-bottle jute bag, rope handles",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-08",
+   "name": "Printed single-bottle bag, black",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-08.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-09",
+   "name": "Two-bottle bag with window, cane handles",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-09.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-10",
+   "name": "Jute gift bag with clear window",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-10.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BW-11",
+   "name": "Printed single-bottle jute bag",
+   "category": "bottle-wine",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bw-11.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-01",
+   "name": "Evil eye jute pouch with zip",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-01.jpg",
+   "featured": 8
+  },
+  {
+   "code": "GN-PD-02",
+   "name": "Evil eye print pouch",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-03",
+   "name": "Teal jute zip pouch",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-04",
+   "name": "Cosmetic pouch with coated base",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-05",
+   "name": "Green cotton zip pouch",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-06",
+   "name": "Chambray pencil pouch",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-06.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-07",
+   "name": "Jute toiletry pouch, block print",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-08",
+   "name": "Swirl print toiletry bag",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-08.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-09",
+   "name": "Small jute pouch",
+   "category": "pouches-drawstring",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-pd-09.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-10",
+   "name": "Chambray drawstring backpack",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-10.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-11",
+   "name": "Floral drawstring bag",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-11.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-12",
+   "name": "Cotton and jute drawstring backpack",
+   "category": "pouches-drawstring",
+   "material": "Cotton & jute",
+   "size": "",
+   "image": "catalog/gn-pd-12.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-PD-13",
+   "name": "Drawstring bag, floral trim",
+   "category": "pouches-drawstring",
+   "material": "Cotton",
+   "size": "",
+   "image": "catalog/gn-pd-13.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-01",
+   "name": "Jute backpack, printed pocket",
+   "category": "backpacks-travel",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bt-01.jpg",
+   "featured": 12
+  },
+  {
+   "code": "GN-BT-02",
+   "name": "Jute backpack",
+   "category": "backpacks-travel",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bt-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-03",
+   "name": "Canvas duffel bag",
+   "category": "backpacks-travel",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-bt-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-04",
+   "name": "Canvas shoulder bag",
+   "category": "backpacks-travel",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-bt-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-05",
+   "name": "Pink travel duffel",
+   "category": "backpacks-travel",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-bt-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-06",
+   "name": "Jute document bag",
+   "category": "backpacks-travel",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-bt-06.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-BT-07",
+   "name": "Laptop sleeve, leather-look corners",
+   "category": "backpacks-travel",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-bt-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-01",
+   "name": "Full-colour print jute bag",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-01.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-02",
+   "name": "Farm shop logo jute bag",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-02.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-03",
+   "name": "Food retailer logo jute bag",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-03.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-04",
+   "name": "Two-bottle bag with client print",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-04.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-05",
+   "name": "Printed cosmetic pouch",
+   "category": "custom-branded",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cb-05.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-06",
+   "name": "Slogan print pouch",
+   "category": "custom-branded",
+   "material": "Canvas",
+   "size": "",
+   "image": "catalog/gn-cb-06.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-07",
+   "name": "Event logo jute bag",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-07.jpg",
+   "featured": 0
+  },
+  {
+   "code": "GN-CB-08",
+   "name": "Photo print jute bag",
+   "category": "custom-branded",
+   "material": "Jute",
+   "size": "",
+   "image": "catalog/gn-cb-08.jpg",
+   "featured": 0
+  }
+ ]
+}

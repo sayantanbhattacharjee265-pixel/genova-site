@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+test-results/
+playwright-report/
+.pytest_cache/
+.env
+docs/screenshots/
+
+# Never commit form exports or other data files: this repo is public.
+*.csv
